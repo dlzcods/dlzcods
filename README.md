@@ -6,7 +6,7 @@
 </p>
 
 <h3 align="center">
-  <b>AI Engineer</b> | <b>Informatics Student</b>
+  <b>AI Engineer</b> | <b>Engineering Human-in-the-Loop Workflows & Context-Aware Systems</b>
 </h3>
 
 ---
