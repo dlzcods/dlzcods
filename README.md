@@ -1,52 +1,79 @@
+# Muhammad Abdiel Al Hafiz
 
-<h1 align="center"><b>Hi<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> I'm Muhammad Abdiel Al Hafiz </b></h1>
+**AI Project Manager. AI/ML engineer by training.**
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=F78C6C&center=true&vCenter=true&width=435&lines=AI+whispers+....;....+I+translate+🗣️🧠" />
-</p>
+I build the system around AI output: who owns it, how it is evaluated, where a human reviews it, and what is allowed to ship.
 
-<h3 align="center">
-  <b>AI Engineer</b> | <b>Engineering Human-in-the-Loop Workflows & Context-Aware Systems</b>
-</h3>
+`AI draft → engineer review → evaluation gate → human decision → ship`
 
----
+AI makes output cheap. The work is deciding what deserves to survive.
 
-<!-- visitor -->
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dlzcods&label=Profile%20views&color=0e75b6&style=flat" alt="dlzcods" /> </p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-mobile-still-dark.gif">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/github-readme/evaluation-loop-mobile-still-light.gif">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-still-dark.gif">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-readme/evaluation-loop-still-light.gif">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-mobile-dark.gif">
+  <source media="(max-width: 600px)" srcset="./assets/github-readme/evaluation-loop-mobile-light.gif">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-dark.gif">
+  <img src="./assets/github-readme/evaluation-loop-light.gif" width="960" alt="Three AI outputs move through engineer review and an evaluation gate. Two pass and ship. One is rejected. The decision owner remains human.">
+</picture>
 
-- 🕵🏻 Currently exploring **OCR**, **RAG** and **AI Agents**
-- ✉️: [Muhammad Abdiel Al Hafiz](https://www.linkedin.com/in/muhammad-abdiel-al-hafiz)
-- My journey, story, and project could you read [here](https://hafizabdiel.framer.website/about)
+## Selected evidence
 
-<!-- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+### When two LLM judges disagreed
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"><b> Languages and Tools</b>
+Could an LLM score IELTS-like essays consistently enough to support human graders?
 
-![Python](https://img.shields.io/badge/Python%20-FFFFFF.svg?style=for-the-badge&logo=python&logoColor=blue)
-![MySQL](https://img.shields.io/badge/MySQL-FFFFFF?style=for-the-badge&logo=mysql&logoColor=blue)
-![Laravel](https://img.shields.io/badge/laravel-FFFFFF.svg?style=for-the-badge&logo=laravel&logoColor=blue)
-![VS Code](https://img.shields.io/badge/VS%20Code-FFFFFF.svg?style=for-the-badge&logo=visual-studio-code&logoColor=blue)
-<br>
-![Java](https://img.shields.io/badge/Java-FFFFFF?style=for-the-badge&logo=openjdk&logoColor=blue)
-![NetBeans IDE](https://img.shields.io/badge/NetBeans%20IDE-FFFFFF.svg?style=for-the-badge&logo=apache-netbeans-ide&logoColor=blue)
-![GitHub](https://img.shields.io/badge/github-FFFFFF.svg?style=for-the-badge&logo=github&logoColor=blue)
-<br>
-![Markdown](https://img.shields.io/badge/markdown-FFFFFF.svg?style=for-the-badge&logo=markdown&logoColor=blue)
+I tested 150 essays with GPT-oss-120b and Qwen3-32b, using five independent scoring runs per essay. GPT reached an ICC of 0.943. Qwen reached 0.844, scored 74 of 95 matched essays higher, and sent 92.2% of outputs to human review.
 
-<br>
-<br>
-<br> 
+The result was not a winning model. It was a deployment rule: do not mix models within one cohort, and route unstable judgments to a person.
 
+[Research repository](https://github.com/dlzcods/llm-awe-reliability-fairness) · [Visual report](https://dlzcods.github.io/llm-awe-reliability-fairness/scrolly-report.html)
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Github Stats </b>
+### Know Your Sight
 
-<div  style="display: flex; flex-wrap: wrap; justify-content: center;">
-   <img height="160em" src="https://github-readme-stats.vercel.app/api?username=dlzcods&show_icons=true&theme=default" />
-   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dlzcods&layout=compact" />
-</div>
+Jaya Koding built a browser-based screening prototype for four retinal-image classes. I owned the model work, fine tuned EfficientNetB0, evaluated it per class, and integrated it with the team's product.
 
+The model reached 90.64% held-out accuracy across 844 images. Glaucoma recall was 80.33%, below the other three classes. That gap mattered more than another screenshot of the average.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
+The project placed first at INVFEST X ISF 9.0 and second at PROXOCORIS International 2025. It is competition proof, not a claim of clinical validation.
 
-<br>
--->
+[Repository](https://github.com/dlzcods/eye-disease-classification) · [Live product](https://know-your-sight.vercel.app/) · [Notebook](https://github.com/dlzcods/eye-disease-classification/blob/main/notebook/eye_diseases_classification_4x.ipynb)
+
+### Explainability beyond accuracy
+
+A correct prediction can still be correct for the wrong reason.
+
+I used Grad-CAM to inspect which regions influenced an Alzheimer's classification model. The heatmap did not make the model automatically trustworthy. It made the model easier to question.
+
+[Research note](https://dev.to/dlzcods/how-grad-cam-helped-me-explain-alzheimers-predictions-14n3) · [Notebook](https://www.kaggle.com/code/hafizabdiel/alzheimer-classification-with-swin-efficient-net)
+
+## Private delivery
+
+Some of my most useful work cannot live in a public repository.
+
+That includes Indonesian legal RAG with query reformulation, fine tuned PaddleOCR for low-quality legal documents, and deterministic extraction pipelines where low-confidence fields go to human review. One client needed auditability more than generative flexibility, so GenAI was deliberately left out.
+
+Private code is not an excuse for public overclaiming.
+
+## How I work
+
+1. **No unmeasured claims.** Every AI feature needs an evaluation that matches the cost of its failure.
+2. **Human ownership is explicit.** A model may produce the output, but a named person owns the decision.
+3. **The architecture follows the risk.** Sometimes the right AI system deliberately excludes GenAI.
+
+## Current focus
+
+- Designing evaluation systems for LLM and RAG workflows
+- Running AI-assisted development with explicit review gates
+- Building deterministic extraction and human-in-the-loop pipelines
+- Translating model behavior into product and delivery decisions
+
+## Field proof
+
+Two years building AI systems. Work delivered for clients in Singapore and Australia. Three competition placements with Jaya Koding. Invited to speak at Indonesian universities about how these systems are actually built.
+
+## Contact
+
+[Portfolio](https://hafizabdiel.framer.website/) · [LinkedIn](https://www.linkedin.com/in/muhammad-abdiel-al-hafiz/) · [Email](mailto:hafd324@gmail.com)
