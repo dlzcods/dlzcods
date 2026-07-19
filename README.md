@@ -9,10 +9,6 @@ I build the system around AI output: who owns it, how it is evaluated, where a h
 AI makes output cheap. The work is deciding what deserves to survive.
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-mobile-still-dark.gif">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="./assets/github-readme/evaluation-loop-mobile-still-light.gif">
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-still-dark.gif">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/github-readme/evaluation-loop-still-light.gif">
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-mobile-dark.gif">
   <source media="(max-width: 600px)" srcset="./assets/github-readme/evaluation-loop-mobile-light.gif">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/github-readme/evaluation-loop-dark.gif">
