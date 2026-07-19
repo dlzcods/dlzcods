@@ -15,8 +15,8 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=dlzcods&label=Profile%20views&color=0e75b6&style=flat" alt="dlzcods" /> </p>
 
 - 🕵🏻 Currently exploring **OCR**, **RAG** and **AI Agents**
-- ✉️: [hafiz@abdielz.tech](mailto:hafiz@abdielz.tech) or [Muhammad Abdiel Al Hafiz](https://www.linkedin.com/in/muhammad-abdiel-al-hafiz)
-- My journey, story, and project could you read [here](https://abdielz.tech)
+- ✉️: [Muhammad Abdiel Al Hafiz](https://www.linkedin.com/in/muhammad-abdiel-al-hafiz)
+- My journey, story, and project could you read [here](https://hafizabdiel.framer.website/about)
 
 <!-- <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><br><br>
 
