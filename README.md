@@ -25,4 +25,4 @@ And I choose the architecture based on the risk. Sometimes the right answer is a
 
 ## Contact
 
-[Portfolio](https://abdiel.works/) · [LinkedIn](https://www.linkedin.com/in/muhammad-abdiel-al-hafiz/) · [Email](mailto:hafd324@gmail.com)
+[Portfolio](https://abdiel.works/) · [LinkedIn](https://www.linkedin.com/in/muhammad-abdiel-al-hafiz/) · [Email](mailto:hafd324@gmail.com) · [Kaggle](https://www.kaggle.com/hafizabdiel)
