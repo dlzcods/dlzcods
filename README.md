@@ -1,6 +1,6 @@
 # Muhammad Abdiel Al Hafiz
 
-**AI Project Manager. AI/ML engineer by training.**
+**AI Project Manager. AI/ML engineer.**
 
 I started in AI engineering, but over time I found myself spending more time on the parts around the model: clarifying the problem, keeping delivery moving, checking whether an output is actually reliable, and deciding when a human needs to step in.
 
